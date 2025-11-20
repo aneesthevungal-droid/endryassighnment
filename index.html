@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="condiner-wraper">
+        <div class="sidebar">
+            <h3>Java Script</h3>
+            <hr>
+        </div>
+        <div class="main">
+            <h5>print your name</h5>
+            <div class="card-1">
+
+                <input type="text" class="inpt1" id="inp1">
+                <button id="btn1" onclick="invalue()">Prind</button>
+
+            </div>
+            <div id="divpr">
+                <h4 id="printname"></h4>
+            </div>
+            <hr>
+            <div class="card-2">
+                <h5>persanteg calculeter</h5>
+                <div id="card-2-2">
+                    <input type="text" id="in1" placeholder="value 1..">
+                    <input type="text" id="inb-2-2" placeholder="value 2..">
+                    <button id="btn-2-2">calculate</button>
+                </div>
+                <div id="rtdiv">
+                    <p>persantege value</p>
+                    <h6 id="h6-1"></h6>
+                </div>
+            </div>
+            <hr>
+            <div class="card-3">
+                <h5>Conwerd your text to proper</h5>
+                <div id="card-3-1">
+                    <textarea name="" id="textarea"></textarea>
+                    <button id="card-3-btn1" onclick="textareaval()">Convert</button>
+                    <p id="card-3-p1"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        const namevalue = document.getElementById('inp1')
+
+        //printname
+        function invalue() {
+            const inv = namevalue.value
+            console.log(inv)
+            const printv = document.getElementById('printname')
+            printv.textContent = inv
+        }
+
+        //persantage calculater
+        const fastvalue = document.getElementById('in1')
+        const secentvalue = document.getElementById('inb-2-2')
+
+        function persantegcalculation(a,d){
+             
+           
+        }
+        
+        console.log(persantegcalculation(10,20))
+
+
+       //text convertion
+       
+       const texrareavalue = document.getElementById('textarea')
+       const textarep1 =document.getElementById('card-3-p1')
+       console.log(texrareavalue)
+       console.log(textarep1)
+
+       function textareaval(){
+          
+         const textvalue = texrareavalue.value
+         textarep1.textContent=textvalue
+         textarep1.style.textTransform="capitalize"
+
+
+       }
+       
+
+    </script>
+</body>
+
+</html>
